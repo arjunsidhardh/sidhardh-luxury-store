@@ -237,16 +237,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">SKU: SDH-LR-01</span>
 </div>
 <h1 class="font-headline text-display-md-mobile md:text-display-md text-obsidian" data-design-text-token="display-md">Bordeaux Calfskin Case</h1>
-<p class="font-body text-title-lg text-maroon tabular-nums" data-design-text-token="title-lg">â‚¹2,999</p>
+<p class="font-body text-title-lg text-maroon tabular-nums" data-design-text-token="title-lg" id="product-price">₹2,999</p>
 <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
               Wrapped in vegetable-tanned full-grain calfskin with precision-machined aluminum buttons, raised camera bezel, and an integrated N52 MagSafe array.
             </p>
 </div>
 <!-- Color Finish Variant -->
 <div class="flex flex-col gap-gutter-sm">
-<div class="flex items-center justify-between">
-<span class="font-body text-label-lg uppercase tracking-wider text-obsidian" data-design-text-token="label-lg">Finish</span>
-<span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" id="selected-color-label">Deep Maroon</span>
+<div class="flex items-center justify-between"><span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" id="selected-color-label">Deep Maroon</span>
 </div>
 <div class="flex items-center gap-gutter-md">
 <button aria-label="Deep Maroon" class="color-swatch w-9 h-9 rounded-full bg-maroon ring-2 ring-offset-2 ring-maroon transition-transform duration-state-change" onclick="selectColor(this, 'Deep Maroon', '/images/bordeaux-calfskin.jpg')" type="button"></button>
@@ -340,6 +338,64 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     window.SidCart.syncBadge();
 
+    // Gallery / variant interactions (missing handlers fix)
+    window.setGalleryImage = function (btn, src) {
+      const main = document.getElementById('main-product-img');
+      if (main && src) {
+        main.src = src;
+      }
+      document.querySelectorAll('.thumb-btn').forEach((el) => {
+        el.classList.remove('border-2', 'border-maroon');
+        el.classList.add('border', 'border-light-outline-variant');
+      });
+      if (btn) {
+        btn.classList.remove('border', 'border-light-outline-variant');
+        btn.classList.add('border-2', 'border-maroon');
+      }
+    };
+
+    window.selectColor = function (btn, label, src) {
+      const labelEl = document.getElementById('selected-color-label');
+      if (labelEl && label) labelEl.textContent = label;
+
+      document.querySelectorAll('.color-swatch').forEach((el) => {
+        el.classList.remove('ring-2', 'ring-offset-2', 'ring-maroon', 'ring-obsidian');
+        // keep base border styles; selection indicated by ring classes
+        if (el.getAttribute('aria-label') === 'Deep Maroon') {
+          // no-op; class cleanup above handles it
+        }
+      });
+
+      if (btn) {
+        // Use maroon ring for maroon swatch, obsidian ring otherwise (matches existing design intent)
+        const isMaroon = (btn.getAttribute('aria-label') || '').toLowerCase().includes('maroon');
+        btn.classList.add('ring-2', 'ring-offset-2', isMaroon ? 'ring-maroon' : 'ring-obsidian');
+      }
+
+      if (src) {
+        // Update main image and first thumbnail to reflect selected finish
+        const main = document.getElementById('main-product-img');
+        if (main) main.src = src;
+        const firstThumb = document.querySelector('.thumb-btn');
+        if (firstThumb) {
+          const img = firstThumb.querySelector('img');
+          if (img) img.src = src;
+          window.setGalleryImage(firstThumb, src);
+        }
+      }
+    };
+
+    window.selectModel = function (btn) {
+      document.querySelectorAll('.model-btn').forEach((el) => {
+        el.classList.remove('border-2', 'border-maroon', 'bg-light-surface', 'font-bold');
+        el.classList.add('border', 'border-light-outline-variant', 'bg-pure-white');
+      });
+      if (btn) {
+        btn.classList.remove('border', 'border-light-outline-variant', 'bg-pure-white');
+        btn.classList.add('border-2', 'border-maroon', 'bg-light-surface', 'font-bold');
+      }
+    };
+
     function handleAddToBag() {
       const heading = document.querySelector('h1');
       const title = heading ? heading.textContent.trim() : '';
@@ -370,8 +426,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   if (!selected) return;
   const title = document.querySelector('h1');
   if (title) title.textContent = selected.title + ' Case';
-  const price = Array.from(document.querySelectorAll('p')).find(el => /â‚¹\s*[0-9,]+/.test(el.textContent));
-  if (price) price.textContent = 'â‚¹' + Number(selected.price).toLocaleString('en-IN');
+  const price = document.getElementById('product-price') || Array.from(document.querySelectorAll('p')).find(el => (el.textContent || '').includes('₹') || (el.textContent || '').includes('2,999'));
+  if (price) price.textContent = '₹' + Number(selected.price).toLocaleString('en-IN');
   const mainImage = document.getElementById('main-product-img');
   if (mainImage) {
     mainImage.src = selected.src;
@@ -392,3 +448,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
 
 </body></html>
+
+
+
+

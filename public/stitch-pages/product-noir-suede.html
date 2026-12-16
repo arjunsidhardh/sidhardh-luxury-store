@@ -1,0 +1,448 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Noir Suede Case — SIDHARDH</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'maroon': '#6B1426',
+        'on-maroon': '#FFFFFF',
+        'obsidian': '#110E0F',
+        'on-obsidian': '#FFFFFF',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#4B0013',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6B1426',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#835055',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDBBC0',
+        'light-on-secondary-container': '#340F14',
+        'light-tertiary': '#00271F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#003F33',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#110E0F',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#E8D6D6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F0',
+        'light-surface-container': '#FDE9EA',
+        'light-surface-container-high': '#F7E4E4',
+        'light-surface-container-highest': '#F1DEDE',
+        'light-on-surface': '#23191A',
+        'light-surface-variant': '#F9DCDD',
+        'light-on-surface-variant': '#554243',
+        'light-outline': '#887173',
+        'light-outline-variant': '#DBC0C1',
+        'light-inverse-surface': '#110E0F',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#FFB2B8',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2B8',
+        'dark-on-primary': '#620C20',
+        'dark-primary-container': '#6B1426',
+        'dark-on-primary-container': '#F17C8A',
+        'dark-secondary': '#F7B6BB',
+        'dark-on-secondary': '#4E2428',
+        'dark-secondary-container': '#68393E',
+        'dark-on-secondary-container': '#E4A5AA',
+        'dark-tertiary': '#9BD2C1',
+        'dark-on-tertiary': '#00382D',
+        'dark-tertiary-container': '#003F33',
+        'dark-on-tertiary-container': '#75AA9B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1112',
+        'dark-on-background': '#F1DEDE',
+        'dark-surface': '#1A1112',
+        'dark-surface-dim': '#1A1112',
+        'dark-surface-bright': '#423637',
+        'dark-surface-container-lowest': '#150C0D',
+        'dark-surface-container-low': '#23191A',
+        'dark-surface-container': '#271D1E',
+        'dark-surface-container-high': '#322728',
+        'dark-surface-container-highest': '#3D3233',
+        'dark-on-surface': '#F1DEDE',
+        'dark-surface-variant': '#554243',
+        'dark-on-surface-variant': '#DBC0C1',
+        'dark-outline': '#A38B8C',
+        'dark-outline-variant': '#554243',
+        'dark-inverse-surface': '#F1DEDE',
+        'dark-inverse-on-surface': '#392E2E',
+        'dark-inverse-primary': '#A03D4B',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '450ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Libre+Baskerville:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Announcement Bar -->
+<div class="bg-obsidian text-on-obsidian py-gutter-sm px-gutter-md text-center">
+<p class="font-body text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">
+        Complimentary Express Shipping Across India Â· Bespoke Monogramming Available
+      </p>
+</div>
+<!-- Sticky Navbar -->
+<header class="sticky top-0 z-40 bg-pure-white border-b border-light-outline-variant">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+<div class="flex items-center gap-gutter-md">
+<button aria-label="Toggle navigation" class="md:hidden inline-flex items-center justify-center w-10 h-10 text-obsidian hover:text-maroon transition-colors duration-state-change" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<a class="flex items-center gap-gutter-xs" href="/" target="_parent">
+<span class="font-headline text-title-lg tracking-widest uppercase text-obsidian" data-design-text-token="title-lg">SIDHARDH</span>
+<span aria-hidden="true" class="w-2 h-2 rounded-full bg-maroon inline-block"></span>
+</a>
+</div>
+<nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+<a class="font-body text-label-lg uppercase tracking-widest text-obsidian hover:text-maroon transition-colors duration-state-change" data-design-text-token="label-lg" href="/" target="_parent">Home</a>
+<a class="font-body text-label-lg uppercase tracking-widest text-obsidian hover:text-maroon transition-colors duration-state-change" data-design-text-token="label-lg" href="/shop" target="_parent">Shop</a>
+<a class="font-body text-label-lg uppercase tracking-widest text-maroon border-b-2 border-maroon pb-1" data-design-text-token="label-lg" href="/featured" target="_parent">Featured</a>
+<a class="font-body text-label-lg uppercase tracking-widest text-obsidian hover:text-maroon transition-colors duration-state-change" data-design-text-token="label-lg" href="/contact" target="_parent">Contact</a>
+</nav>
+<div class="flex items-center gap-gutter-md">
+<a aria-label="Search collection" class="inline-flex items-center justify-center w-10 h-10 text-obsidian hover:text-maroon transition-colors duration-state-change" href="/shop" target="_parent">
+<span class="material-symbols-outlined">search</span>
+</a>
+<a aria-label="Shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 text-obsidian hover:text-maroon transition-colors duration-state-change" href="/cart" target="_parent">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute top-1 right-0 min-w-4 h-4 px-1 rounded-full bg-maroon text-on-maroon font-body text-label-sm flex items-center justify-center tabular-nums" id="nav-bag-count">2</span>
+</a>
+</div>
+</div>
+<nav aria-label="Mobile" class="md:hidden border-t border-light-outline-variant bg-pure-white px-gutter-md py-gutter-md flex flex-col gap-gutter-sm" hidden="" id="mobile-nav">
+<a class="py-gutter-xs font-body text-label-lg uppercase tracking-widest text-obsidian" href="/" target="_parent">Home</a>
+<a class="py-gutter-xs font-body text-label-lg uppercase tracking-widest text-obsidian" href="/shop" target="_parent">Shop</a>
+<a class="py-gutter-xs font-body text-label-lg uppercase tracking-widest text-maroon" href="/featured" target="_parent">Featured</a>
+<a class="py-gutter-xs font-body text-label-lg uppercase tracking-widest text-obsidian" href="/contact" target="_parent">Contact</a>
+</nav>
+</header>
+<main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="mb-gutter-xl flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+<a class="hover:text-obsidian" href="/shop" target="_parent">Shop</a>
+<span aria-hidden="true">/</span>
+<a class="hover:text-obsidian" href="/shop" target="_parent">Atelier Leather</a>
+<span aria-hidden="true">/</span>
+<span class="text-obsidian font-bold">Bordeaux Calfskin</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-section items-start">
+<!-- Product Gallery (7 cols) -->
+<div class="lg:col-span-7 flex flex-col gap-gutter-md">
+<div class="aspect-[4/5] bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden">
+<img alt="Bordeaux Calfskin Leather iPhone Case" class="w-full h-full object-cover transition-opacity duration-state-change" id="main-product-img" src="/images/bordeaux-calfskin.jpg"/>
+</div>
+<div class="grid grid-cols-4 gap-gutter-md">
+<button class="thumb-btn aspect-square bg-light-surface border-2 border-maroon rounded-sm overflow-hidden" onclick="setGalleryImage(this, '/images/bordeaux-calfskin.jpg')" type="button">
+<img alt="Front view" class="w-full h-full object-cover" src="/images/bordeaux-calfskin.jpg"/>
+</button>
+<button class="thumb-btn aspect-square bg-light-surface border border-light-outline-variant hover:border-obsidian rounded-sm overflow-hidden" onclick="setGalleryImage(this, '/images/noir-suede.jpg')" type="button">
+<img alt="Anodized camera bezel detail" class="w-full h-full object-cover" src="/images/noir-suede.jpg"/>
+</button>
+<button class="thumb-btn aspect-square bg-light-surface border border-light-outline-variant hover:border-obsidian rounded-sm overflow-hidden" onclick="setGalleryImage(this, '/images/noir-suede.jpg')" type="button">
+<img alt="Microfiber suede interior and MagSafe ring" class="w-full h-full object-cover" src="/images/noir-suede.jpg"/>
+</button>
+<button class="thumb-btn aspect-square bg-light-surface border border-light-outline-variant hover:border-obsidian rounded-sm overflow-hidden" onclick="setGalleryImage(this, '/images/noir-suede.jpg')" type="button">
+<img alt="Editorial studio view" class="w-full h-full object-cover" src="/images/noir-suede.jpg"/>
+</button>
+</div>
+</div>
+<!-- Product Purchase Info (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+<div class="border-b border-light-outline-variant pb-gutter-lg flex flex-col gap-gutter-sm">
+<div class="flex items-center justify-between gap-gutter-sm">
+<span class="font-body text-label-sm uppercase tracking-widest text-maroon" data-design-text-token="label-sm">Aramid Fiber Series</span>
+<span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">SKU: SDH-AR-05</span>
+</div>
+<h1 class="font-headline text-display-md-mobile md:text-display-md text-obsidian" data-design-text-token="display-md">Noir Suede Case</h1>
+<p class="font-body text-title-lg text-maroon tabular-nums" data-design-text-token="title-lg" id="product-price">₹2,499</p>
+<p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Soft-touch matte shell with an Alcantara-lined core, delivering a refined tactile finish in a slim silhouette.
+            </p>
+</div>
+<!-- Color Finish Variant -->
+<div class="flex flex-col gap-gutter-sm">
+<div class="flex items-center justify-between"><span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" id="selected-color-label">Obsidian Black</span>
+</div>
+<div class="flex items-center gap-gutter-md">
+<button aria-label="Deep Maroon" class="color-swatch w-9 h-9 rounded-full bg-maroon ring-2 ring-offset-2 ring-maroon transition-transform duration-state-change" onclick="selectColor(this, 'Deep Maroon', '/images/bordeaux-calfskin.jpg')" type="button"></button>
+<button aria-label="Obsidian Black" class="color-swatch w-9 h-9 rounded-full bg-obsidian border border-light-outline-variant hover:ring-2 hover:ring-offset-2 hover:ring-obsidian transition-transform duration-state-change" onclick="selectColor(this, 'Obsidian Black', '/images/noir-suede.jpg')" type="button"></button>
+<button aria-label="Alabaster White" class="color-swatch w-9 h-9 rounded-full bg-pure-white border border-obsidian hover:ring-2 hover:ring-offset-2 hover:ring-obsidian transition-transform duration-state-change" onclick="selectColor(this, 'Alabaster White', '/images/alabaster-ceramic.jpg')" type="button"></button>
+</div>
+</div>
+<!-- Device Model Variant -->
+<div class="flex flex-col gap-gutter-sm">
+<span class="font-body text-label-lg uppercase tracking-wider text-obsidian" data-design-text-token="label-lg">Device Model</span>
+<div class="grid grid-cols-2 gap-gutter-sm">
+<button class="model-btn py-gutter-sm px-gutter-md rounded-sm border-2 border-maroon bg-light-surface text-obsidian font-body text-body-md font-bold transition-colors duration-state-change" onclick="selectModel(this)" type="button">iPhone 16 Pro Max</button>
+<button class="model-btn py-gutter-sm px-gutter-md rounded-sm border border-light-outline-variant bg-pure-white text-obsidian hover:border-obsidian font-body text-body-md transition-colors duration-state-change" onclick="selectModel(this)" type="button">iPhone 16 Pro</button>
+<button class="model-btn py-gutter-sm px-gutter-md rounded-sm border border-light-outline-variant bg-pure-white text-obsidian hover:border-obsidian font-body text-body-md transition-colors duration-state-change" onclick="selectModel(this)" type="button">iPhone 15 Pro Max</button>
+<button class="model-btn py-gutter-sm px-gutter-md rounded-sm border border-light-outline-variant bg-pure-white text-obsidian hover:border-obsidian font-body text-body-md transition-colors duration-state-change" onclick="selectModel(this)" type="button">iPhone 15 Pro</button>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col sm:flex-row gap-gutter-md pt-gutter-sm">
+<button class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-maroon text-on-maroon rounded-sm uppercase tracking-widest hover:bg-light-primary transition-colors duration-state-change" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" id="add-to-bag-btn" onclick="handleAddToBag()" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">shopping_bag</span>
+<span class="font-body text-label-lg" data-design-text-token="label-lg">Add to Bag</span>
+</button>
+<a class="flex-1 inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-obsidian text-on-obsidian rounded-sm uppercase tracking-widest hover:bg-light-on-surface-variant transition-colors duration-state-change" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" href="/checkout" target="_parent">
+<span class="font-body text-label-lg" data-design-text-token="label-lg">Buy Now</span>
+</a>
+</div>
+<!-- Craft Specifications -->
+<div class="border-t border-light-outline-variant pt-gutter-lg flex flex-col gap-gutter-md">
+<div class="flex items-start gap-gutter-md">
+<span aria-hidden="true" class="material-symbols-outlined text-maroon">verified</span>
+<div>
+<h2 class="font-body text-title-md text-obsidian" data-design-text-token="title-md">MagSafe N52 Precision Array</h2>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Seamless wireless charging and magnetic wallet alignment.</p>
+</div>
+</div>
+<div class="flex items-start gap-gutter-md">
+<span aria-hidden="true" class="material-symbols-outlined text-maroon">shield</span>
+<div>
+<h2 class="font-body text-title-md text-obsidian" data-design-text-token="title-md">2-Meter Drop Architecture</h2>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Shock-absorbing polycarbonate core lined with Japanese microfiber suede.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-obsidian text-on-obsidian border-t border-on-obsidian/15">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+<div class="flex flex-col gap-gutter-sm">
+<span class="font-headline text-title-lg tracking-widest uppercase text-on-obsidian" data-design-text-token="title-lg">SIDHARDH</span>
+<p class="font-body text-body-md text-on-obsidian/70" data-design-text-token="body-md">
+            Architectural phone cases crafted in full-grain leather, 600D aramid, and anodized aluminum.
+          </p>
+</div>
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-body text-label-lg uppercase tracking-widest text-on-obsidian" data-design-text-token="label-lg">Collections</h3>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/shop" target="_parent">Atelier Leather</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/shop" target="_parent">Obsidian Aramid</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/shop" target="_parent">Anodized Metal</a>
+</div>
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-body text-label-lg uppercase tracking-widest text-on-obsidian" data-design-text-token="label-lg">Client Care</h3>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/cart" target="_parent">Shopping Bag</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/checkout" target="_parent">WhatsApp Checkout</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/contact" target="_parent">Contact Atelier</a>
+</div>
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-body text-label-lg uppercase tracking-widest text-on-obsidian" data-design-text-token="label-lg">Atelier Direct</h3>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian tabular-nums" href="tel:9645103122">+91 9645103122</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="https://instagram.com/arjun.sidhardh">@arjun.sidhardh</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="mailto:arjunsidhardh@gmail.com">arjunsidhardh@gmail.com</a>
+</div>
+</div>
+<div class="border-t border-on-obsidian/15 py-gutter-md px-gutter-md md:px-page-margin">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+<p class="font-body text-body-md text-on-obsidian/60" data-design-text-token="body-md">Â© 2026 SIDHARDH Atelier. All rights reserved.</p>
+<p class="font-body text-body-md text-on-obsidian/60" data-design-text-token="body-md">Black Â· White Â· Maroon</p>
+</div>
+</div>
+</footer>
+</div>
+<script src="/cart.js"></script>
+<script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener('click', () => { mobileNav.hidden = !mobileNav.hidden; });
+    }
+
+    window.SidCart.syncBadge();
+
+    // Gallery / variant interactions (missing handlers fix)
+    window.setGalleryImage = function (btn, src) {
+      const main = document.getElementById('main-product-img');
+      if (main && src) {
+        main.src = src;
+      }
+      document.querySelectorAll('.thumb-btn').forEach((el) => {
+        el.classList.remove('border-2', 'border-maroon');
+        el.classList.add('border', 'border-light-outline-variant');
+      });
+      if (btn) {
+        btn.classList.remove('border', 'border-light-outline-variant');
+        btn.classList.add('border-2', 'border-maroon');
+      }
+    };
+
+    window.selectColor = function (btn, label, src) {
+      const labelEl = document.getElementById('selected-color-label');
+      if (labelEl && label) labelEl.textContent = label;
+
+      document.querySelectorAll('.color-swatch').forEach((el) => {
+        el.classList.remove('ring-2', 'ring-offset-2', 'ring-maroon', 'ring-obsidian');
+      });
+
+      if (btn) {
+        const isMaroon = (btn.getAttribute('aria-label') || '').toLowerCase().includes('maroon');
+        btn.classList.add('ring-2', 'ring-offset-2', isMaroon ? 'ring-maroon' : 'ring-obsidian');
+      }
+
+      if (src) {
+        const main = document.getElementById('main-product-img');
+        if (main) main.src = src;
+        const firstThumb = document.querySelector('.thumb-btn');
+        if (firstThumb) {
+          const img = firstThumb.querySelector('img');
+          if (img) img.src = src;
+          window.setGalleryImage(firstThumb, src);
+        }
+      }
+    };
+
+    window.selectModel = function (btn) {
+      document.querySelectorAll('.model-btn').forEach((el) => {
+        el.classList.remove('border-2', 'border-maroon', 'bg-light-surface', 'font-bold');
+        el.classList.add('border', 'border-light-outline-variant', 'bg-pure-white');
+      });
+      if (btn) {
+        btn.classList.remove('border', 'border-light-outline-variant', 'bg-pure-white');
+        btn.classList.add('border-2', 'border-maroon', 'bg-light-surface', 'font-bold');
+      }
+    };
+
+    function handleAddToBag() {
+      const heading = document.querySelector('h1');
+      const title = heading ? heading.textContent.trim() : '';
+      const catalog = window.SidCart.catalog;
+      let id = null;
+      Object.keys(catalog).some(key => {
+        if (catalog[key].title === title || catalog[key].short + ' Case' === title) { id = key; return true; }
+        return false;
+      });
+      if (!id) id = new URLSearchParams(window.location.search).get('id') || 'noir-suede';
+      const colorEl = document.getElementById('selected-color-label');
+      const color = colorEl ? colorEl.textContent.trim() : catalog[id].color;
+      const modelBtn = document.querySelector('.model-btn.border-2') || document.querySelector('.model-btn');
+      const model = modelBtn ? modelBtn.textContent.trim() : catalog[id].model;
+      window.SidCart.add(id, { color: color, model: model, qty: 1 });
+      const btn = document.getElementById('add-to-bag-btn');
+      const label = btn.querySelector('span:last-child');
+      label.textContent = 'Added to Bag';
+      setTimeout(() => { label.textContent = 'Add to Bag'; }, 1400);
+    }
+  </script>
+
+<script>
+(function () {
+  const products = {'bordeaux-calfskin': {'id': 'bordeaux-calfskin', 'title': 'Bordeaux Calfskin', 'price': '2999', 'src': '/images/bordeaux-calfskin.jpg'}, 'obsidian-aramid': {'id': 'obsidian-aramid', 'title': 'Obsidian Aramid', 'price': '3499', 'src': '/images/obsidian-aramid.jpg'}, 'alabaster-ceramic': {'id': 'alabaster-ceramic', 'title': 'Alabaster Ceramic', 'price': '2799', 'src': '/images/alabaster-ceramic.jpg'}, 'crimson-stitch': {'id': 'crimson-stitch', 'title': 'Crimson Stitch', 'price': '3199', 'src': '/images/crimson-stitch.jpg'}, 'noir-suede': {'id': 'noir-suede', 'title': 'Noir Suede', 'price': '2499', 'src': '/images/noir-suede.jpg'}, 'oxblood-folio': {'id': 'oxblood-folio', 'title': 'Oxblood Folio', 'price': '3999', 'src': '/images/oxblood-folio.jpg'}};
+  const params = new URLSearchParams(window.location.search);
+  const selected = products[params.get('id')] || products['noir-suede'];
+  if (!selected) return;
+  const title = document.querySelector('h1');
+  if (title) title.textContent = selected.title + ' Case';
+  const price = document.getElementById('product-price') || Array.from(document.querySelectorAll('p')).find(el => (el.textContent || '').includes('₹') || (el.textContent || '').includes('2,999'));
+  if (price) price.textContent = '₹' + Number(selected.price).toLocaleString('en-IN');
+  const mainImage = document.getElementById('main-product-img');
+  if (mainImage) {
+    mainImage.src = selected.src;
+    mainImage.alt = selected.title + ' phone case';
+  }
+  document.querySelectorAll('img').forEach(img => {
+    if (img.id !== 'main-product-img' && img.closest('button, a')) return;
+    if (img.id !== 'main-product-img' && /Front view|Editorial studio view|Anodized|Microfiber/i.test(img.alt || '')) {
+      img.src = selected.src;
+      img.alt = selected.title + ' detail';
+    }
+  });
+  const crumb = Array.from(document.querySelectorAll('nav a, nav span, [aria-label="Breadcrumb"] span'))
+    .find(el => /Bordeaux Calfskin/i.test(el.textContent));
+  if (crumb) crumb.textContent = selected.title;
+  document.title = selected.title + ' Case â€” SIDHARDH';
+})();
+</script>
+
+</body></html>
+
+
+
+
