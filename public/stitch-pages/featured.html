@@ -1,0 +1,441 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Featured — SIDHARDH</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'maroon': '#6B1426',
+        'on-maroon': '#FFFFFF',
+        'obsidian': '#110E0F',
+        'on-obsidian': '#FFFFFF',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#4B0013',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6B1426',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#835055',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDBBC0',
+        'light-on-secondary-container': '#340F14',
+        'light-tertiary': '#00271F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#003F33',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#110E0F',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#E8D6D6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F0',
+        'light-surface-container': '#FDE9EA',
+        'light-surface-container-high': '#F7E4E4',
+        'light-surface-container-highest': '#F1DEDE',
+        'light-on-surface': '#23191A',
+        'light-surface-variant': '#F9DCDD',
+        'light-on-surface-variant': '#554243',
+        'light-outline': '#887173',
+        'light-outline-variant': '#DBC0C1',
+        'light-inverse-surface': '#110E0F',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#FFB2B8',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2B8',
+        'dark-on-primary': '#620C20',
+        'dark-primary-container': '#6B1426',
+        'dark-on-primary-container': '#F17C8A',
+        'dark-secondary': '#F7B6BB',
+        'dark-on-secondary': '#4E2428',
+        'dark-secondary-container': '#68393E',
+        'dark-on-secondary-container': '#E4A5AA',
+        'dark-tertiary': '#9BD2C1',
+        'dark-on-tertiary': '#00382D',
+        'dark-tertiary-container': '#003F33',
+        'dark-on-tertiary-container': '#75AA9B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1112',
+        'dark-on-background': '#F1DEDE',
+        'dark-surface': '#1A1112',
+        'dark-surface-dim': '#1A1112',
+        'dark-surface-bright': '#423637',
+        'dark-surface-container-lowest': '#150C0D',
+        'dark-surface-container-low': '#23191A',
+        'dark-surface-container': '#271D1E',
+        'dark-surface-container-high': '#322728',
+        'dark-surface-container-highest': '#3D3233',
+        'dark-on-surface': '#F1DEDE',
+        'dark-surface-variant': '#554243',
+        'dark-on-surface-variant': '#DBC0C1',
+        'dark-outline': '#A38B8C',
+        'dark-outline-variant': '#554243',
+        'dark-inverse-surface': '#F1DEDE',
+        'dark-inverse-on-surface': '#392E2E',
+        'dark-inverse-primary': '#A03D4B',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '450ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Libre+Baskerville:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Announcement Bar -->
+<div class="bg-obsidian text-on-obsidian py-gutter-sm px-gutter-md text-center">
+<p class="font-body text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">
+        Complimentary Express Shipping Across India Â· Bespoke Monogramming Available
+      </p>
+</div>
+<!-- Sticky Navbar -->
+<header class="sticky top-0 z-40 bg-pure-white border-b border-light-outline-variant">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+<div class="flex items-center gap-gutter-md">
+<button aria-label="Toggle navigation" class="md:hidden inline-flex items-center justify-center w-10 h-10 text-obsidian hover:text-maroon transition-colors duration-state-change" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<a class="flex items-center gap-gutter-xs" href="/" target="_parent">
+<span class="font-headline text-title-lg tracking-widest uppercase text-obsidian" data-design-text-token="title-lg">SIDHARDH</span>
+<span aria-hidden="true" class="w-2 h-2 rounded-full bg-maroon inline-block"></span>
+</a>
+</div>
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a class="font-body text-label-lg uppercase tracking-widest text-obsidian hover:text-maroon transition-colors duration-state-change" data-design-text-token="label-lg" href="/" target="_parent">Home</a>
+          <a class="font-body text-label-lg uppercase tracking-widest text-obsidian hover:text-maroon transition-colors duration-state-change" data-design-text-token="label-lg" href="/shop" target="_parent">Shop</a>
+          <a class="font-body text-label-lg uppercase tracking-widest text-maroon border-b-2 border-maroon pb-1" data-design-text-token="label-lg" href="/featured" target="_parent">Featured</a>
+          <a class="font-body text-label-lg uppercase tracking-widest text-obsidian hover:text-maroon transition-colors duration-state-change" data-design-text-token="label-lg" href="/contact" target="_parent">Contact</a>
+        </nav>
+<div class="flex items-center gap-gutter-md">
+<a aria-label="Search collection" class="inline-flex items-center justify-center w-10 h-10 text-obsidian hover:text-maroon transition-colors duration-state-change" href="/shop" target="_parent">
+<span class="material-symbols-outlined">search</span>
+</a>
+<a aria-label="Shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 text-obsidian hover:text-maroon transition-colors duration-state-change" href="/cart" target="_parent">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute top-1 right-0 min-w-4 h-4 px-1 rounded-full bg-maroon text-on-maroon font-body text-label-sm flex items-center justify-center tabular-nums" id="nav-bag-count">2</span>
+</a>
+</div>
+</div>
+<!-- Mobile Drawer Nav -->
+        <!-- Mobile Drawer Nav -->
+        <nav aria-label="Mobile" class="md:hidden border-t border-light-outline-variant bg-pure-white px-gutter-md py-gutter-md flex flex-col gap-gutter-sm" hidden="" id="mobile-nav">
+          <a class="py-gutter-xs font-body text-label-lg uppercase tracking-widest text-obsidian" href="/" target="_parent">Home</a>
+          <a class="py-gutter-xs font-body text-label-lg uppercase tracking-widest text-obsidian" href="/shop" target="_parent">Shop</a>
+          <a class="py-gutter-xs font-body text-label-lg uppercase tracking-widest text-maroon" href="/featured" target="_parent">Featured</a>
+          <a class="py-gutter-xs font-body text-label-lg uppercase tracking-widest text-obsidian" href="/contact" target="_parent">Contact</a>
+        </nav>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+      <section class="bg-obsidian text-on-obsidian">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <p class="font-body text-label-sm uppercase tracking-widest text-light-inverse-primary" data-design-text-token="label-sm">
+              SIDHARDH Selection
+            </p>
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-on-obsidian text-balance" data-design-text-token="display-lg">
+              Featured Pieces.<br/>Best Sellers &amp; New Arrivals.
+            </h1>
+            <p class="font-body text-body-lg text-on-obsidian/80 max-w-measure" data-design-text-token="body-lg">
+              A focused edit of our most requested designs and the latest atelier releases.
+            </p>
+            <div class="flex flex-wrap gap-gutter-md pt-gutter-sm">
+              <a class="inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-maroon text-on-maroon rounded-sm uppercase tracking-widest hover:bg-maroon-container transition-colors duration-state-change ease-state-change" href="#best-sellers">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Shop Best Sellers</span>
+              </a>
+              <a class="inline-flex items-center justify-center px-gutter-lg py-gutter-md border border-on-obsidian/40 text-on-obsidian rounded-sm uppercase tracking-widest hover:border-on-obsidian transition-colors duration-state-change ease-state-change" href="#new-arrivals">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">New Arrivals</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="aspect-[16/10] rounded-sm overflow-hidden border border-on-obsidian/15 bg-light-surface-container-highest">
+              <img alt="SIDHARDH featured luxury phone cases" class="w-full h-full object-cover" src="/images/hero-case.jpg"/>
+            </div>
+          </div>
+        </div>
+      </section><!-- New Arrivals -->
+<section class="bg-light-surface py-section border-y border-light-outline-variant" id="new-arrivals">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+<div>
+<p class="font-body text-label-sm uppercase tracking-widest text-maroon mb-gutter-xs" data-design-text-token="label-sm">Just Released</p>
+<h2 class="font-headline text-display-md-mobile md:text-display-md text-obsidian" data-design-text-token="display-md">New Arrivals</h2>
+</div>
+<a class="inline-flex items-center gap-gutter-xs font-body text-label-lg uppercase tracking-widest text-obsidian hover:text-maroon transition-colors duration-state-change" href="/shop" target="_parent">
+<span data-design-text-token="label-lg">View All</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+<!-- COMPONENT: card-elevated -->
+<a class="group flex flex-col bg-pure-white border border-light-outline-variant rounded-sm overflow-hidden transition-colors duration-state-change hover:border-obsidian" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" href="/product-details?id=bordeaux-calfskin" target="_parent">
+<div class="aspect-[3/4] bg-light-surface overflow-hidden">
+<img alt="Bordeaux Calfskin Case" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="/images/bordeaux-calfskin.jpg"/>
+</div>
+<div class="p-gutter-md flex flex-col gap-gutter-xs">
+<header class="flex items-baseline justify-between gap-gutter-sm">
+<h3 class="font-headline text-title-md text-obsidian" data-design-text-token="title-md">Bordeaux Calfskin</h3>
+<p class="font-body text-body-md text-maroon font-bold tabular-nums" data-design-text-token="body-md">â‚¹2,999</p>
+</header>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Deep maroon leather Â· MagSafe</p>
+</div>
+</a>
+<a class="group flex flex-col bg-pure-white border border-light-outline-variant rounded-sm overflow-hidden transition-colors duration-state-change hover:border-obsidian" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" href="/product-details?id=obsidian-aramid" target="_parent">
+<div class="aspect-[3/4] bg-light-surface overflow-hidden">
+<img alt="Obsidian Aramid Case" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="/images/obsidian-aramid.jpg"/>
+</div>
+<div class="p-gutter-md flex flex-col gap-gutter-xs">
+<header class="flex items-baseline justify-between gap-gutter-sm">
+<h3 class="font-headline text-title-md text-obsidian" data-design-text-token="title-md">Obsidian Aramid</h3>
+<p class="font-body text-body-md text-maroon font-bold tabular-nums" data-design-text-token="body-md">â‚¹3,499</p>
+</header>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">600D carbon weave Â· Ultra-slim</p>
+</div>
+</a>
+<a class="group flex flex-col bg-pure-white border border-light-outline-variant rounded-sm overflow-hidden transition-colors duration-state-change hover:border-obsidian" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" href="/product-details?id=alabaster-ceramic" target="_parent">
+<div class="aspect-[3/4] bg-light-surface overflow-hidden">
+<img alt="Alabaster Ceramic Case" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="/images/alabaster-ceramic.jpg"/>
+</div>
+<div class="p-gutter-md flex flex-col gap-gutter-xs">
+<header class="flex items-baseline justify-between gap-gutter-sm">
+<h3 class="font-headline text-title-md text-obsidian" data-design-text-token="title-md">Alabaster Ceramic</h3>
+<p class="font-body text-body-md text-maroon font-bold tabular-nums" data-design-text-token="body-md">â‚¹2,799</p>
+</header>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Matte pearl finish Â· Black bezel</p>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- Best Sellers -->
+<section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section" id="best-sellers">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+<div>
+<p class="font-body text-label-sm uppercase tracking-widest text-maroon mb-gutter-xs" data-design-text-token="label-sm">Client Favorites</p>
+<h2 class="font-headline text-display-md-mobile md:text-display-md text-obsidian" data-design-text-token="display-md">Best Sellers</h2>
+</div>
+<a class="inline-flex items-center gap-gutter-xs font-body text-label-lg uppercase tracking-widest text-obsidian hover:text-maroon transition-colors duration-state-change" href="/shop" target="_parent">
+<span data-design-text-token="label-lg">Shop Full Catalog</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+<!-- Best Seller 1 -->
+<article class="group flex flex-col bg-pure-white border border-light-outline-variant rounded-sm overflow-hidden transition-colors duration-state-change hover:border-obsidian" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<a class="aspect-[3/4] bg-light-surface overflow-hidden block" href="/product-details?id=crimson-stitch" target="_parent">
+<img alt="Crimson Stitch Case" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="/images/crimson-stitch.jpg"/>
+</a>
+<div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+<header class="flex items-baseline justify-between gap-gutter-sm">
+<h3 class="font-headline text-title-md text-obsidian" data-design-text-token="title-md">Crimson Stitch</h3>
+<p class="font-body text-body-md text-maroon font-bold tabular-nums" data-design-text-token="body-md">â‚¹3,199</p>
+</header>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Pebbled black &amp; maroon trim</p>
+</div>
+<footer class="px-gutter-md pb-gutter-md">
+<button class="w-full py-gutter-sm bg-obsidian text-on-obsidian rounded-sm font-body text-label-lg uppercase tracking-widest hover:bg-maroon transition-colors duration-state-change ease-state-change" onclick="addToBag(this, 'Crimson Stitch')" type="button">
+<span data-design-text-token="label-lg">Add to Bag</span>
+</button>
+</footer>
+</article>
+<!-- Best Seller 2 -->
+<article class="group flex flex-col bg-pure-white border border-light-outline-variant rounded-sm overflow-hidden transition-colors duration-state-change hover:border-obsidian" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<a class="aspect-[3/4] bg-light-surface overflow-hidden block" href="/product-details?id=noir-suede" target="_parent">
+<img alt="Noir Suede Case" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="/images/noir-suede.jpg"/>
+</a>
+<div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+<header class="flex items-baseline justify-between gap-gutter-sm">
+<h3 class="font-headline text-title-md text-obsidian" data-design-text-token="title-md">Noir Suede</h3>
+<p class="font-body text-body-md text-maroon font-bold tabular-nums" data-design-text-token="body-md">â‚¹2,499</p>
+</header>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Matte jet black Â· Alcantara core</p>
+</div>
+<footer class="px-gutter-md pb-gutter-md">
+<button class="w-full py-gutter-sm bg-obsidian text-on-obsidian rounded-sm font-body text-label-lg uppercase tracking-widest hover:bg-maroon transition-colors duration-state-change ease-state-change" onclick="addToBag(this, 'Noir Suede')" type="button">
+<span data-design-text-token="label-lg">Add to Bag</span>
+</button>
+</footer>
+</article>
+<!-- Best Seller 3 -->
+<article class="group flex flex-col bg-pure-white border border-light-outline-variant rounded-sm overflow-hidden transition-colors duration-state-change hover:border-obsidian" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<a class="aspect-[3/4] bg-light-surface overflow-hidden block" href="/product-details?id=oxblood-folio" target="_parent">
+<img alt="Oxblood Folio Case" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="/images/oxblood-folio.jpg"/>
+</a>
+<div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+<header class="flex items-baseline justify-between gap-gutter-sm">
+<h3 class="font-headline text-title-md text-obsidian" data-design-text-token="title-md">Oxblood Folio</h3>
+<p class="font-body text-body-md text-maroon font-bold tabular-nums" data-design-text-token="body-md">â‚¹3,999</p>
+</header>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Maroon MagSafe cardholder</p>
+</div>
+<footer class="px-gutter-md pb-gutter-md">
+<button class="w-full py-gutter-sm bg-obsidian text-on-obsidian rounded-sm font-body text-label-lg uppercase tracking-widest hover:bg-maroon transition-colors duration-state-change ease-state-change" onclick="addToBag(this, 'Oxblood Folio')" type="button">
+<span data-design-text-token="label-lg">Add to Bag</span>
+</button>
+</footer>
+</article>
+<!-- Best Seller 4 -->
+<article class="group flex flex-col bg-pure-white border border-light-outline-variant rounded-sm overflow-hidden transition-colors duration-state-change hover:border-obsidian" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<a class="aspect-[3/4] bg-light-surface overflow-hidden block" href="/product-details?id=bordeaux-calfskin" target="_parent">
+<img alt="Bordeaux Calfskin Case" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="/images/bordeaux-calfskin.jpg"/>
+</a>
+<div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+<header class="flex items-baseline justify-between gap-gutter-sm">
+<h3 class="font-headline text-title-md text-obsidian" data-design-text-token="title-md">Bordeaux Calfskin</h3>
+<p class="font-body text-body-md text-maroon font-bold tabular-nums" data-design-text-token="body-md">â‚¹2,999</p>
+</header>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Signature smooth maroon leather</p>
+</div>
+<footer class="px-gutter-md pb-gutter-md">
+<button class="w-full py-gutter-sm bg-obsidian text-on-obsidian rounded-sm font-body text-label-lg uppercase tracking-widest hover:bg-maroon transition-colors duration-state-change ease-state-change" onclick="addToBag(this, 'Bordeaux Calfskin')" type="button">
+<span data-design-text-token="label-lg">Add to Bag</span>
+</button>
+</footer>
+</article>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-obsidian text-on-obsidian border-t border-on-obsidian/15">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+<div class="flex flex-col gap-gutter-sm">
+<span class="font-headline text-title-lg tracking-widest uppercase text-on-obsidian" data-design-text-token="title-lg">SIDHARDH</span>
+<p class="font-body text-body-md text-on-obsidian/70" data-design-text-token="body-md">
+            Architectural phone cases crafted in full-grain leather, 600D aramid, and anodized aluminum.
+          </p>
+</div>
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-body text-label-lg uppercase tracking-widest text-on-obsidian" data-design-text-token="label-lg">Collections</h3>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/shop" target="_parent">Atelier Leather</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/shop" target="_parent">Obsidian Aramid</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/shop" target="_parent">Anodized Metal</a>
+</div>
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-body text-label-lg uppercase tracking-widest text-on-obsidian" data-design-text-token="label-lg">Client Care</h3>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/cart" target="_parent">Shopping Bag</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/checkout" target="_parent">WhatsApp Checkout</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="/contact" target="_parent">Contact Atelier</a>
+</div>
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-body text-label-lg uppercase tracking-widest text-on-obsidian" data-design-text-token="label-lg">Atelier Direct</h3>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian tabular-nums" href="tel:9645103122">+91 9645103122</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="https://instagram.com/arjun.sidhardh">@arjun.sidhardh</a>
+<a class="font-body text-body-md text-on-obsidian/75 hover:text-on-obsidian" href="mailto:arjunsidhardh@gmail.com">arjunsidhardh@gmail.com</a>
+</div>
+</div>
+<div class="border-t border-on-obsidian/15 py-gutter-md px-gutter-md md:px-page-margin">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+<p class="font-body text-body-md text-on-obsidian/60" data-design-text-token="body-md">Â© 2026 SIDHARDH Atelier. All rights reserved.</p>
+<p class="font-body text-body-md text-on-obsidian/60" data-design-text-token="body-md">Black Â· White Â· Maroon</p>
+</div>
+</div>
+</footer>
+</div>
+<script src="/cart.js"></script>
+<script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener('click', () => {
+        mobileNav.hidden = !mobileNav.hidden;
+      });
+    }
+
+    window.SidCart.syncBadge();
+
+    function addToBag(btn, name) {
+      window.SidCart.addByName(name, { qty: 1 });
+      const label = btn.querySelector('span');
+      const original = label.textContent;
+      label.textContent = 'Added to Bag';
+      btn.classList.remove('bg-obsidian');
+      btn.classList.add('bg-maroon');
+      setTimeout(() => {
+        label.textContent = original;
+        btn.classList.remove('bg-maroon');
+        btn.classList.add('bg-obsidian');
+      }, 1200);
+    }
+  </script>
+</body></html>
+
+
+
+
